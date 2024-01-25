@@ -1,5 +1,18 @@
 Welcome to the sonoff wiki!
 
+### Sonoff RF R2 POWER v 1.3 
+```
+MAC: 48:55:19:73:73:1E -
+       hasdware: sonoff basic R2 - 1.3
+	ESP Chip Id	7566110 (ESP8285N08)
+	Flash Chip Id	0x14325E (DOUT)
+	Flash Size	1024 KB
+	Program Flash Size	1024 KB
+	Program Size	493 KB
+	Free Program Space	508 KB
+	Free Memory	29.7 KB
+```
+
 ### References
 
 Wgranie firmwarewu https://www.smartnydom.pl/wgrywanie-firmware-supla-do-sonoff/  
