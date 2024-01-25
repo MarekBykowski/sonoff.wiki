@@ -22,3 +22,4 @@ Confoguruj urzadzenie i buduj firmware https://gui-generic-builder.supla.io/
 Opis procka dla sonoff https://svitla.com/blog/esp8266-vs-esp8285-vs-esp32  
 Jaki CPU? https://svitla.com/blog/esp8266-vs-esp8285-vs-esp32  
 Dwie wersje sonoff, wgrywania firmware https://www.youtube.com/watch?v=Q5r09CVmq3Y  
+Od energo-dom tam skad kupilem gotowego sonoff+supla https://test.energo-dom.pl/supla-konfiguracja-polaczenia-i-urzadzen  
