@@ -28,6 +28,9 @@ Leaving...
 Staying in bootloader.
 ```
 
+![image](https://github.com/MarekBykowski/sonoff/assets/7657686/d85f5da1-fc29-409d-a544-963f047423a7)
+
+
 ### References
 
 Flahser https://github.com/marcelstoer/nodemcu-pyflasher/releases  
