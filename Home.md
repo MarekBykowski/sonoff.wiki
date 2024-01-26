@@ -1,6 +1,8 @@
 Welcome to the sonoff wiki!
 
 ### Sonoff RF R2 POWER v 1.3 
+_Didn't really work_
+
 ```
 Command: esptool.py --port COM4 --baud 115200 --after no_reset write_flash --flash_size detect --flash_mode dio 0x00000 C:\Users\xxbykowm\Downloads\sonoff\sonoff-rf-basicr2-v1.3\GUI-Generic.v7.10.12.m1M64.fCPU160.bin --erase-all
 
