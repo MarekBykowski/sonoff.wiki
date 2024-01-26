@@ -33,6 +33,8 @@ Staying in bootloader.
 
 ### References
 
+#### Most reliable
+
 Flahser https://github.com/marcelstoer/nodemcu-pyflasher/releases  
 HOWTO greatest ever https://gui-generic-builder.supla.io/guide/  
 
