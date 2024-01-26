@@ -30,6 +30,7 @@ Staying in bootloader.
 
 ![image](https://github.com/MarekBykowski/sonoff/assets/7657686/d85f5da1-fc29-409d-a544-963f047423a7)
 
+![image](https://github.com/MarekBykowski/sonoff/assets/7657686/c93aa885-0a45-4a3e-a3bd-e08cce401f32)
 
 ### References
 
