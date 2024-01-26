@@ -34,6 +34,10 @@ Staying in bootloader.
 ### References
 
 Flahser https://github.com/marcelstoer/nodemcu-pyflasher/releases  
+HOWTO greatest ever https://gui-generic-builder.supla.io/guide/  
+
+#### Others
+
 Wgranie firmwarewu https://www.smartnydom.pl/wgrywanie-firmware-supla-do-sonoff/  
 Firmware stad https://www.supla.org/en/download  
 SONOFF  block diagram https://sonoff.tech/wp-content/uploads/2021/07/SONOFF_BAISCR2_ETL_Security_CDR.pdf  
