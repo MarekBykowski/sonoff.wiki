@@ -2,15 +2,30 @@ Welcome to the sonoff wiki!
 
 ### Sonoff RF R2 POWER v 1.3 
 ```
-MAC: 48:55:19:73:73:1E -
-       hasdware: sonoff basic R2 - 1.3
-	ESP Chip Id	7566110 (ESP8285N08)
-	Flash Chip Id	0x14325E (DOUT)
-	Flash Size	1024 KB
-	Program Flash Size	1024 KB
-	Program Size	493 KB
-	Free Program Space	508 KB
-	Free Memory	29.7 KB
+Command: esptool.py --port COM4 --baud 115200 --after no_reset write_flash --flash_size detect --flash_mode dio 0x00000 C:\Users\xxbykowm\Downloads\sonoff\sonoff-rf-basicr2-v1.3\GUI-Generic.v7.10.12.m1M64.fCPU160.bin --erase-all
+
+esptool.py v3.0
+Serial port COM4
+Connecting....
+Detecting chip type... ESP8266
+Chip is ESP8285
+Features: WiFi, Embedded Flash
+Crystal is 26MHz
+MAC: 9c:9c:1f:ab:53:1d
+Uploading stub...
+Running stub...
+Stub running...
+Configuring flash size...
+Auto-detected Flash size: 1MB
+Erasing flash (this may take a while)...
+Chip erase completed successfully in 2.0s
+Flash params set to 0x0220
+Compressed 589648 bytes to 409880...
+Wrote 589648 bytes (409880 compressed) at 0x00000000 in 36.5 seconds (effective 129.4 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Staying in bootloader.
 ```
 
 ### References
